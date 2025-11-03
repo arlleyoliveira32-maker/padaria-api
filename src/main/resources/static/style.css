@@ -1,0 +1,129 @@
+/* --- 1. Reset Básico e Fontes --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Melhor escolha para layout responsivo */
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9; /* Fundo suave para contraste */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh; /* Ocupa a altura total da viewport */
+}
+
+/* --- 2. Estilo do Conteúdo Principal --- */
+header, footer {
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+main {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 90%; /* Responsividade básica */
+    max-width: 450px; /* Limite máximo para formulários */
+    margin: 30px auto;
+}
+
+/* --- 3. Estilo do Formulário e Inputs --- */
+h2 {
+    margin-bottom: 25px;
+    color: #007bff; /* Azul primário */
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block; /* Garante que o label ocupe toda a linha */
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #007bff; /* Foco visual */
+    outline: none; /* Remove o contorno padrão do navegador */
+}
+
+/* . Estilo da Lista de Usuários --- */
+#listaUsuarios {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #eee; /* Linha divisória */
+}
+
+#usuariosList {
+    list-style: none; /* Remove os pontos padrão da lista */
+    padding: 0;
+}
+
+#usuariosList li {
+    background-color: #f9f9f9;
+    padding: 12px 15px;
+    border-left: 5px solid #007bff; /* Detalhe visual */
+    margin-bottom: 8px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between; /* Alinha o conteúdo dentro do item */
+    align-items: center;
+}
+
+/* Estilo para a mensagem de carregamento/erro */
+#usuariosList .loading {
+    background-color: #fff3cd; /* Amarelo suave */
+    color: #856404;
+    border-left-color: #ffc107;
+    font-weight: normal;
+}
+
+/* Oculta a mensagem de erro/vazio inicialmente */
+.hidden {
+    display: none !important;
+}
+
+
+/* --- 4. Estilo do Botão --- */
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745; /* Verde para ação de sucesso/cadastro */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button[type="submit"]:hover {
+    background-color: #218838; /* Escurece no hover */
+}
+
+button[type="submit"]:active {
+    transform: scale(0.99); /* Pequena animação de clique */
+}

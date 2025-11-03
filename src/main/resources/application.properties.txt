@@ -1,0 +1,29 @@
+spring.application.name=padaria-api
+
+# --- 1. CONFIGURA??O DE CONEX?O (H2) ---
+# Habilita o console web do H2
+spring.h2.console.enabled=true
+spring.h2.console.path=/h2-console
+
+# Configura??es do banco de dados H2 em mem?ria
+spring.datasource.url=jdbc:h2:mem:padaria
+spring.datasource.driver-class-name=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=
+
+
+# --- 2. CONFIGURA??ES JPA / HIBERNATE ---
+# ?? Recomendado para H2 em mem?ria: Apaga e recria o esquema a cada startup.
+# Mude para 'update' se precisar manter os dados durante restarts.
+spring.jpa.hibernate.ddl-auto=create-drop 
+
+# Exibe comandos SQL no console
+spring.jpa.show-sql=true
+
+# ? NOVO: Formata o SQL exibido para torn?-lo leg?vel (indentado e quebra de linha)
+spring.jpa.properties.hibernate.format_sql=true
+
+
+# --- 3. CONFIGURA??ES DO SERVIDOR ---
+# Porta do servidor (opcional, 8080 ? o padr?o)
+server.port=8080
